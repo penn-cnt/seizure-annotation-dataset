@@ -7,8 +7,8 @@ Code to reproduce the technical validation and data overview analyses from our o
 - `code/` — analysis notebooks and scripts (run order in [`code/README.MD`](code/README.MD)):
   - `metadata_notebook.ipynb` — assemble seizure metadata and electrode localizations
   - `annotation_analysis_and_consensus.ipynb` — builds the majority-vote consensus annotations that every downstream analysis loads
-  - `analyzing_annotator_reliability.ipynb` — inter-rater and consensus reliability (manuscript Figs. 3–4)
-  - `WAVENET_validation_analysis.py` — example model benchmark against consensus (Fig. 5)
+  - `analyzing_annotator_reliability.ipynb` — inter-rater and consensus reliability (manuscript Figs. 5-7)
+  - `WAVENET_validation_analysis.py` — example model benchmark against consensus (Fig. 4)
   - `BIDS_seizure_saving.py` — export seizures to iEEG-BIDS
   - `config.py` / `utils.py` — data paths and shared helpers (edit `config.py` for your local paths)
 - `METADATA/`, `PROCESSED_DATA/`, `RAW_DATA/` — local data directories referenced by the code
